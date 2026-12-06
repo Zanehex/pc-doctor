@@ -17,7 +17,7 @@ def check_cpu():
     # defining the dict and returning it.
     cpu = {"Name": "check_cpu", "Status": status, "average": round(average, 2), "busiest_core": (f"{bc_status} at {busiest_core}"), "total_lp": lp,}
     if show_lp:
-        cpu = cpu | {"logical processer utilization": uti}
+        cpu = cpu | {"logical processor utilization": uti}
     return cpu
 
     
