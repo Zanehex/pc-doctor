@@ -6,11 +6,7 @@ def check_status(variable, ok=50, warning=80, critical =100):
         status = "ok"
     elif variable <= warning:
         status = "warning"
-    elif variable <= critical:
-        status = "critical"
-    elif variable > critical:
-        status = f"status is beyond critical, and at {variable}"
     else:
-        status = "ERROR"
+        status = "critical"
     return status
 

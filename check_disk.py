@@ -11,7 +11,7 @@ def check_disk(path):
     (use) = byte_CON(storage[1])
     (free) = byte_CON(storage[2])
     percent = storage[3]
-    status = check_status(storage[3], 80, 90)
+    status = check_status(storage[3], ok=80, warning=90)
     # Dict making 
     disk = {"Name": "check_disk", "Status": status, "total": (f"{total[0]} GB, {total[1]} MB"), "free": (f"{free[0]} GB, {free[1]} MB"), "used": (f"{use[0]} GB, {use[1]} MB"), "percent": percent}
     return disk
