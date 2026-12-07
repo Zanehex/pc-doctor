@@ -1,10 +1,16 @@
 
 # takes the number given and then returns a str of its respected status; is assumed it will be used for numbers out of 100 and that the higher the number the worse it is.
-def check_status(number):
-    if number <= 50:
-        variable = "ok"
-    elif number <= 80:
-        variable = "warning"
+
+def check_status(variable, ok=50, warning=80, critical =100):
+    if variable <= ok:
+        status = "ok"
+    elif variable <= warning:
+        status = "warning"
+    elif variable <= critical:
+        status = "critical"
+    elif variable > critical:
+        status = f"status is beyond critical, and at {variable}"
     else:
-        variable = "critical"
-    return variable
+        status = "ERROR"
+    return status
+

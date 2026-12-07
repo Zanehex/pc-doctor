@@ -1,6 +1,6 @@
 # pc-doctor 2026 dec
 
-## as of beta release v0.1.0. a PC health check that runs through a series of checks and returns a Dict. 
+## as of beta release v0.2.0. a PC health check that runs through a series of checks and returns a Dict. 
 
 This is a PC health scan. It will return a Dict printed in the terminal of your current PC at this point it does 
 * CPU: average usage across all logical processors, plus the busiest single core (an average can hide a core stuck at 100%) 
